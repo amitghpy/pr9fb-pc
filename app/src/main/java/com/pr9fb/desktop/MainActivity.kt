@@ -163,7 +163,7 @@ class MainActivity : AppCompatActivity() {
                 .setPlatform("Windows")
                 .setPlatformVersion("10.0.0")
                 .setArchitecture("x86")
-                .setBitness(UserAgentMetadata.BITNESS_64)
+                .setBitness(64)
                 .setModel("")
                 .build()
             WebSettingsCompat.setUserAgentMetadata(webView.settings, meta)
